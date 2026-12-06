@@ -1,16 +1,16 @@
 {
   "name": "@cocreate/scroll",
   "version": "3.0.0",
-  "description": "A simple scroll component in vanilla javascript. Easily configured using HTML5 attributes and/or JavaScript API.",
+  "description": "Declarative browser scroll controls for targeting elements and coordinating scroll behavior through HTML attributes or JavaScript.",
   "keywords": [
-    "scroll",
-    "low-code",
-    "realtime",
-    "realtime-framework",
-    "collaboration",
-    "shared-editing",
-    "html5-framework",
-    "javascript-framework"
+    "javascript",
+    "browser",
+    "scrolling",
+    "scroll-control",
+    "dom",
+    "html",
+    "declarative",
+    "cocreatejs"
   ],
   "publishConfig": {
     "access": "public"
