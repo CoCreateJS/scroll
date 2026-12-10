@@ -1,6 +1,6 @@
 {
   "name": "@cocreate/scroll",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "description": "Declarative browser scroll controls for targeting elements and coordinating scroll behavior through HTML attributes or JavaScript.",
   "keywords": [
     "javascript",
