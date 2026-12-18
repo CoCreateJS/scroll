@@ -1,5 +1,5 @@
 import Observer from "@cocreate/observer";
-import Actions from "@cocreate/actions";
+import { actions as Actions } from "@cocreate/elements";
 
 const selector =
     "[scroll], [scroll-to], [scrollable-x], [scrollable-y], [scroll-up], [scroll-down], [scroll-top], [scroll-bottom], [scroll-limbo], [scroll-intersect], [scrolling]";
