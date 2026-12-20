@@ -39,9 +39,10 @@ const predicates = {
 
 const CoCreateScroll = {
     init() {
-        events.init("scroll", ["scroll"]);
+        const registrations = { scroll: { events: ["scroll"] } };
         for (const prefix in predicates)
-            events.init(prefix, ["scroll"], predicates[prefix]);
+            registrations[prefix] = { events: ["scroll"], callback: predicates[prefix] };
+        events.init(registrations);
     }
 };
 
